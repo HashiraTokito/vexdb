@@ -1,0 +1,34 @@
+# Compiled binaries & build output
+/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Local database data directories
+/data/
+*.wal
+*.sst
+
+# Profiling & coverage artifacts
+*.prof
+coverage.txt
+
+# Python SDK & benchmark environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
