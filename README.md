@@ -1,10 +1,14 @@
 # VexDB
 
 [![CI](https://github.com/HashiraTokito/vexdb/actions/workflows/ci.yml/badge.svg)](https://github.com/HashiraTokito/vexdb/actions/workflows/ci.yml)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-vexdb--six.vercel.app-00F5A0?style=flat&logo=vercel&logoColor=white)](https://vexdb-six.vercel.app/)
 [![Go Version](https://img.shields.io/badge/Go-1.22+-00ADD8?logo=go&logoColor=white)](https://go.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **A distributed hybrid key-value & vector storage engine built from scratch in Go — combining an LSM-Tree storage core, Raft consensus, and an HNSW vector index.**
+
+> **Live Interactive 3D Showcase & In-Browser Sandbox:** [https://vexdb-six.vercel.app/](https://vexdb-six.vercel.app/)  
+> Test `PUT`/`GET`/`DELETE` with live CRC32 WAL frames & SSTable flushes, trigger a **"Kill Raft Leader"** failover simulation, and explore the HNSW vector graph right in your browser.
 
 ---
 
@@ -63,7 +67,9 @@ vexdb/
 │   └── results/              # Reproducible CSVs + plotted PNG charts
 ├── docs/
 │   ├── design-doc.md         # Master 1-page Design Doc
+│   ├── website-blueprint.md  # Interactive 3D showcase design & architecture notes
 │   └── adr/                  # Architecture Decision Records
+├── web/                      # 3D interactive showcase & live VexDB sandbox (Vite + React + Three.js, deployed on Vercel)
 ├── deploy/
 │   └── docker-compose.yml    # Local 3-node cluster setup
 ├── .github/workflows/ci.yml  # Automated test, race-detector & vet pipeline
@@ -76,6 +82,7 @@ vexdb/
 
 * **[Design Doc (`docs/design-doc.md`)](docs/design-doc.md)** — Goals, non-goals, architecture, trade-offs, and failure modes.
 * **[ADR 001: LSM-Tree vs. B+Tree](docs/adr/001-lsm-vs-btree.md)** — Why VexDB uses an LSM-Tree storage engine.
+* **[Website Blueprint (`docs/website-blueprint.md`)](docs/website-blueprint.md)** — Creative direction & architecture behind the [live interactive demo](https://vexdb-six.vercel.app/).
 
 ---
 
