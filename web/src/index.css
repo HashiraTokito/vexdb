@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-void: #04060a;
+    --bg-surface: #0b0f17;
+    --accent-mint: #00f5a0;
+    --accent-amber: #ffb020;
+    --accent-violet: #a855f7;
+    --text-primary: #f4f7fb;
+    --text-muted: #94a3b8;
+  }
+
+  html {
+    background-color: #04060a;
+    color: #f4f7fb;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    scroll-behavior: auto;
+  }
+
+  body {
+    overflow-x: hidden;
+    cursor: crosshair;
+  }
+
+  button,
+  a,
+  input,
+  [role="button"] {
+    cursor: pointer;
+  }
+}
+
+.font-display {
+  font-family: "Chakra Petch", "Space Grotesk", sans-serif;
+}
+
+.font-heading {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.font-mono-tech {
+  font-family: "JetBrains Mono", monospace;
+}
+
+/* EDL-inspired dark glass card with subtle chromatic edge highlight */
+.glass-card {
+  background: linear-gradient(
+    145deg,
+    rgba(13, 18, 28, 0.76) 0%,
+    rgba(6, 9, 15, 0.88) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.07);
+}
+
+.glass-card-mint {
+  border-color: rgba(0, 245, 160, 0.24);
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.55),
+    0 0 28px rgba(0, 245, 160, 0.09),
+    inset 0 1px 0 rgba(0, 245, 160, 0.18);
+}
+
+.glass-card-amber {
+  border-color: rgba(255, 176, 32, 0.24);
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.55),
+    0 0 28px rgba(255, 176, 32, 0.09),
+    inset 0 1px 0 rgba(255, 176, 32, 0.18);
+}
+
+.glass-card-violet {
+  border-color: rgba(168, 85, 247, 0.28);
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.55),
+    0 0 28px rgba(168, 85, 247, 0.11),
+    inset 0 1px 0 rgba(168, 85, 247, 0.2);
+}
+
+/* Perspective tilt cards inspired by EDL floating panels */
+.tilt-left {
+  transform: perspective(1000px) rotateY(8deg) rotateX(2deg);
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
+}
+.tilt-left:hover {
+  transform: perspective(1000px) rotateY(0deg) rotateX(0deg) translateY(-4px);
+}
+
+.tilt-right {
+  transform: perspective(1000px) rotateY(-8deg) rotateX(2deg);
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
+}
+.tilt-right:hover {
+  transform: perspective(1000px) rotateY(0deg) rotateX(0deg) translateY(-4px);
+}
+
+@media (max-width: 1024px) {
+  .tilt-left,
+  .tilt-right {
+    transform: none;
+  }
+}
+
+/* Subtle architectural grid overlay */
+.bg-grid-pattern {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #04060a;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 245, 160, 0.25);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 245, 160, 0.5);
+}
