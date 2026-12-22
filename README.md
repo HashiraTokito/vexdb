@@ -82,7 +82,7 @@ vexdb/
 ## Roadmap & Milestones
 
 - [ ] **Phase 1 (`v0.1.0`) — Single-Node Persistent Storage Engine**
-  - [ ] Write-Ahead Log (WAL) with CRC32 checksums & crash-recovery tests
+  - [x] Write-Ahead Log (WAL) with CRC32 checksums & crash-recovery tests
   - [ ] In-memory MemTable (SkipList)
   - [ ] SSTable flush, Bloom filters, and background compaction
   - [ ] Interactive `vexdb-cli` (`PUT`, `GET`, `DELETE`, `SCAN`, `STATS`)
