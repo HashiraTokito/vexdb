@@ -80,8 +80,8 @@ export function MetricsAndFooter({ onNavigate }: MetricsAndFooterProps) {
                 { text: "Master Design Doc & ADR 001", done: true },
                 { text: "GitHub Actions CI (go test -race)", done: true },
                 { text: "Append-Only WAL + CRC32 + 6 Tests", done: true },
-                { text: "SkipList MemTable & SSTable Flush", done: false },
-                { text: "Per-SSTable Bloom Filters & CLI", done: false },
+                { text: "SkipList MemTable + 7 Race-Safe Tests", done: true },
+                { text: "SSTable Flush, Bloom Filters & CLI", done: false },
               ],
             },
             {
