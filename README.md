@@ -90,7 +90,7 @@ vexdb/
 
 - [ ] **Phase 1 (`v0.1.0`) — Single-Node Persistent Storage Engine**
   - [x] Write-Ahead Log (WAL) with CRC32 checksums & crash-recovery tests
-  - [ ] In-memory MemTable (SkipList)
+  - [x] In-memory MemTable (SkipList)
   - [ ] SSTable flush, Bloom filters, and background compaction
   - [ ] Interactive `vexdb-cli` (`PUT`, `GET`, `DELETE`, `SCAN`, `STATS`)
 - [ ] **Phase 2 (`v0.5.0`) — Networking & Distributed Raft Cluster**
